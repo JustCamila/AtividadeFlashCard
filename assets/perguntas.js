@@ -7,11 +7,11 @@ criarCartao(
 criarCartao(
     'Programação',
     'Qual a tag no html para criar um paragrafo?',
-    'É a tag <p>'
+    'É a tag p'
 )
 
 criarCartao(
     'Programação',
     'al a tag html utilizada para criar um formulário',
-    'É a tag <form>'
+    'É a tag form'
 )
